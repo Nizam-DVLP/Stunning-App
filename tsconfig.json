@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "src/compoents/LaserFlow", "src/compoents/PageTranstion.jsx", "src/compoents/Logo.jsx", "src/compoents/pulling/Home.jsx", "src/compoents/pulling/Landyard.jsx"  ],
   "exclude": ["node_modules"]
 }
